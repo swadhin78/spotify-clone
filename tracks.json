@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "title": "SoundHelix Song 1",
+    "artist": "SoundHelix",
+    "duration": 348,
+    "artwork": "https://picsum.photos/200?random=1",
+    "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"
+  },
+  {
+    "id": 2,
+    "title": "SoundHelix Song 2",
+    "artist": "SoundHelix",
+    "duration": 289,
+    "artwork": "https://picsum.photos/200?random=2",
+    "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3"
+  },
+  {
+    "id": 3,
+    "title": "SoundHelix Song 3",
+    "artist": "SoundHelix",
+    "duration": 399,
+    "artwork": "https://picsum.photos/200?random=3",
+    "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3"
+  }
+]
